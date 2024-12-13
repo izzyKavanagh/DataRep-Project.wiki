@@ -22,4 +22,6 @@ The 'To-Do List' page is structured as follows:
 * Edit Button: when clicked enables the 'edit mode view' - a delete button appears beside each task on the To-Do checklist. In 'Edit Mode' the edit button reads 'Save' and must be clicked again to exit 'Edit Mode'
 * Delete Button: when clicked deletes the task from the To-Do Checklist
 * Navigation Bar: links to the four pages of the app and persists throughout use of the app
-![Screenshot_13-12-2024_44912_localhost](https://github.com/user-attachments/assets/b0c97b53-7335-4282-8ff9-95f185f7f693)
+
+## To-Do List Page 
+![Screenshot_13-12-2024_45318_localhost](https://github.com/user-attachments/assets/e1aa1823-3e6c-4264-95ea-89697ceae164)
