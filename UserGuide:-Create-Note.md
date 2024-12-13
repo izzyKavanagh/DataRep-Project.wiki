@@ -12,7 +12,7 @@ The 'Create Note' page is structured as follows:
 
 ### 3-Functionality
 * Input field: allows user to enter a note title
-* Text Editor: allows user to enter note body and format it with new lines
+* Text Editor: allows user to enter note body and format it with new lines and html tags
 * Save Button: when clicked saves new note and links user back to Notes page (new note will now be displayed)
 
 ## Create Note Page
