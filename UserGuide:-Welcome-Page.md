@@ -1,7 +1,7 @@
 ### 1-Opening The App
 Upon opening the app, the user is presented with the app's welcome page.
 
-## 2-Purpose of The Page
+### 2-Purpose of The Page
 This page's purpose is to act as the welcome page of the application and provide a quick and aesthetically pleasing introduction to the app's general purpose.
 
 ### 3-Welcome Page Structure
