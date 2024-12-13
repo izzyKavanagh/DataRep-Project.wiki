@@ -1,7 +1,7 @@
-## 1-Purpose of the page
+### 1-Purpose of the page
 The To-Do List page's purpose is to fetch or add the user's tasks and display them on a to-do list.
 
-## 2-Page Structure
+### 2-Page Structure
 The 'To-Do List' page is structured as follows:
 
 * Card displaying information about to-do lists and benefits of using them
@@ -11,7 +11,7 @@ The 'To-Do List' page is structured as follows:
 * Button to add Tasks
 * Modals to enter new tasks/confirm deletion of tasks
 
-## 3-Functionality
+### 3-Functionality
 * Card displaying information and benefits is unchangeable by user
 * Card displaying the To-Do List checklist is updated when the user completes, adds, or deletes a task
 > * Tasks on To-Do list are sorted based on completion status: checked tasks are placed at the bottom of the list, and unchecked tasks remain at the top of the list
