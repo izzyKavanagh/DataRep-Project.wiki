@@ -20,6 +20,7 @@ The 'Notes' page is structured as follows:
 ### 3-Functionality
 * Card displaying preview of notes is clickable and opens a modal with full view of note and buttons for close, edit, delete
 * Card displaying preview of notes also displays date created (unchangeable by user) and date edit (updated when note is edited)
+* Card and Modal displaying note preserves html formatting of note - displays styled text
 * Modal Displaying full note:
 > * Close Button: closes modal
 > * Edit Button: links to Edit Notes Page (see UserGuide: Edit Notes Page for more information)
