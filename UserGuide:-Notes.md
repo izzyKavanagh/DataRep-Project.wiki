@@ -15,3 +15,6 @@ Card displaying current location weather is updated every time the user changes 
 If the Search Current Location Button is clicked it opens the search page
 If the Clear Current Location Button is clicked the weather data for the current location is cleared and the current location weather card is not displayed. The current location weather card on the home page is also cleared
 If the back button is clicked the user is brought back to the home page
+
+## Notes Page
+![Screenshot_13-12-2024_44912_localhost](https://github.com/user-attachments/assets/2b2f4ce9-d068-4658-b8b5-3fe746c5dcaf)
