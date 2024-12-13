@@ -1,14 +1,15 @@
-1-Purpose of the page
+### 1-Purpose of the page
 The Notes page's purpose is to display the user's notes as well as allow the user to create, edit and delete notes. The user may also search notes by title
 
-2-Page Structure
+### 2-Page Structure
 The 'Notes' page is structured as follows:
-* 
+* Cards 
 Card displaying the user's current location weather -> location, weather icon, temperature, weather description, temperature feels like, high temperature, low temperature, pressure, humidity
 Search Current Location Button
 Clear Current Location Button
 Back button at the top of the page
-3-Functionality
+
+### 3-Functionality
 Card displaying the current location details is updated every time the page is loaded
 Card displaying current location weather is only visible if the user has set a current location
 Card displaying current location weather is updated every time the user changes the current location, but page must be reloaded to see the updated card
